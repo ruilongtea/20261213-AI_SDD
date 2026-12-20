@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171a17">
+  <meta name="theme-color" content="#24180d">
   <meta name="description" content="陳亭蓉書法班，二十年專業書法教學。在瑞龍 茶與陶，放鬆靜心，寫出自己的字。">
   <title>陳亭蓉書法班｜在一筆一畫之間，尋回心的安定</title>
 
@@ -20,14 +20,14 @@
   <style>
     :root {
       color-scheme: dark;
-      --ink: #171a17;
-      --ink-soft: #20241f;
-      --paper: #e9e1d1;
-      --paper-dim: #bcb5a7;
-      --muted: #9c9b8e;
-      --gold: #c4a875;
-      --gold-light: #dfc99e;
-      --line: rgba(233, 225, 209, .15);
+      --ink: #171109;
+      --ink-soft: #24180d;
+      --paper: #f1dfb3;
+      --paper-dim: #d4bc82;
+      --muted: #c1aa75;
+      --gold: #d2a94d;
+      --gold-light: #f2d58a;
+      --line: rgba(210, 169, 77, .24);
       --serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
       --sans: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
     }
@@ -46,7 +46,7 @@
     body {
       margin: 0;
       background:
-        radial-gradient(ellipse at 82% 12%, rgba(108, 99, 73, .1), transparent 34rem),
+        radial-gradient(ellipse at 82% 12%, rgba(210, 169, 77, .12), transparent 34rem),
         var(--ink);
       color: var(--paper);
       font-family: var(--sans);
@@ -98,7 +98,8 @@
       align-items: center;
       justify-content: space-between;
       padding: 27px clamp(22px, 6vw, 88px);
-      border-bottom: 1px solid rgba(233, 225, 209, .1);
+      border-bottom: 1px solid rgba(210, 169, 77, .18);
+      background: linear-gradient(180deg, rgba(23, 17, 9, .88), rgba(23, 17, 9, 0));
     }
 
     .brand {
@@ -155,6 +156,9 @@
       gap: 4vw;
       padding: 150px clamp(22px, 10vw, 150px) 100px;
       isolation: isolate;
+      background:
+        radial-gradient(circle at 78% 48%, rgba(210, 169, 77, .09), transparent 22rem),
+        repeating-linear-gradient(135deg, rgba(210, 169, 77, .018) 0 1px, transparent 1px 9px);
     }
 
     .hero::before {
@@ -199,6 +203,7 @@
       font-weight: 400;
       letter-spacing: .12em;
       line-height: 1.55;
+      color: #f1ddb0;
     }
 
     .hero-subtitle {
@@ -332,8 +337,10 @@
 
     /* CSS:ABOUT-START */
     .about-section {
-      background: var(--paper);
-      color: var(--ink);
+      background:
+        radial-gradient(circle at 14% 22%, rgba(166, 120, 47, .12), transparent 18rem),
+        linear-gradient(135deg, #efe0b7, #d9bd7c);
+      color: #342313;
     }
 
     .about-layout {
@@ -348,13 +355,13 @@
       display: grid;
       min-height: 340px;
       place-items: center;
-      border: 1px solid rgba(23, 26, 23, .2);
+      border: 1px solid rgba(91, 61, 29, .28);
     }
 
     .about-mark::before,
     .about-mark::after {
       position: absolute;
-      border: 1px solid rgba(23, 26, 23, .12);
+      border: 1px solid rgba(91, 61, 29, .18);
       border-radius: 50%;
       content: "";
     }
@@ -394,17 +401,17 @@
     }
 
     .about-copy .section-kicker {
-      color: #806b45;
+      color: #80602e;
     }
 
     .about-copy .section-heading p {
-      color: #65665d;
+      color: #68583d;
     }
 
     .about-copy > p {
       max-width: 520px;
       margin: 0;
-      color: #53564e;
+      color: #4d4030;
       font-family: var(--serif);
       font-size: 16px;
       line-height: 2.2;
@@ -416,11 +423,11 @@
       gap: 14px;
       margin-top: 30px;
       padding-top: 19px;
-      border-top: 1px solid rgba(23, 26, 23, .2);
+      border-top: 1px solid rgba(91, 61, 29, .28);
     }
 
     .experience strong {
-      color: #806b45;
+      color: #80602e;
       font-family: var(--serif);
       font-size: 42px;
       font-weight: 400;
@@ -437,8 +444,8 @@
     /* CSS:SKILLS-START */
     .skills-section {
       background:
-        linear-gradient(rgba(196, 168, 117, .035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(196, 168, 117, .035) 1px, transparent 1px),
+        linear-gradient(rgba(210, 169, 77, .055) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(210, 169, 77, .055) 1px, transparent 1px),
         var(--ink-soft);
       background-size: 46px 46px;
     }
@@ -459,7 +466,7 @@
     }
 
     .skill-card:hover {
-      background: #282b25;
+      background: #35240f;
     }
 
     .skill-number {
@@ -502,14 +509,14 @@
       overflow: hidden;
       place-items: center;
       isolation: isolate;
-      background: #292b25;
+      background: #30240f;
     }
 
     .gallery-art::before {
       position: absolute;
       z-index: -1;
       inset: 14px;
-      border: 1px solid rgba(233, 225, 209, .24);
+      border: 1px solid rgba(242, 213, 138, .32);
       content: "";
     }
 
@@ -527,24 +534,24 @@
 
     .gallery-art--demo {
       background:
-        radial-gradient(ellipse at 40% 72%, rgba(191, 157, 105, .17), transparent 38%),
-        linear-gradient(145deg, #36352e, #20231f 70%);
+        radial-gradient(ellipse at 40% 72%, rgba(242, 213, 138, .22), transparent 38%),
+        linear-gradient(145deg, #4a351b, #231608 70%);
     }
 
     .gallery-art--practice {
       background:
-        radial-gradient(ellipse at 70% 22%, rgba(184, 159, 119, .17), transparent 35%),
-        linear-gradient(35deg, #20231f, #34352e);
+        radial-gradient(ellipse at 70% 22%, rgba(242, 213, 138, .22), transparent 35%),
+        linear-gradient(35deg, #24170a, #4b381f);
     }
 
     .gallery-art--gather {
       background:
-        radial-gradient(ellipse at 48% 48%, rgba(134, 133, 106, .2), transparent 40%),
-        linear-gradient(125deg, #292c26, #1d201d);
+        radial-gradient(ellipse at 48% 48%, rgba(210, 169, 77, .24), transparent 40%),
+        linear-gradient(125deg, #382713, #1d1308);
     }
 
     .gallery-character {
-      color: rgba(233, 225, 209, .83);
+      color: rgba(242, 213, 138, .9);
       font-family: var(--serif);
       font-size: clamp(100px, 13vw, 150px);
       line-height: 1;
@@ -603,7 +610,9 @@
 
     /* CSS:CONTACT-START */
     .contact-section {
-      background: #20231f;
+      background:
+        radial-gradient(circle at 85% 25%, rgba(210, 169, 77, .08), transparent 22rem),
+        #24180d;
     }
 
     .contact-layout {
@@ -689,9 +698,9 @@
       width: 100%;
       min-height: 46px;
       padding: 10px 12px;
-      border: 1px solid rgba(233, 225, 209, .2);
+      border: 1px solid rgba(210, 169, 77, .28);
       border-radius: 0;
-      background: rgba(23, 26, 23, .45);
+      background: rgba(23, 17, 9, .58);
       color: var(--paper);
     }
 
